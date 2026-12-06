@@ -69,3 +69,32 @@ Database Name: `fest_db`
 2. Select the `fest_db` database.
 3. Open `fest_joins_part1.sql`.
 4. Execute the SQL queries to see the results.
+
+   ## Session 10 – SQL Joins Part 2
+
+### Topics Covered
+- SELF JOIN
+- Multiple JOINs
+- LEFT JOIN
+- RIGHT JOIN
+- FULL JOIN using UNION
+- GROUP BY and HAVING
+- COUNT() function
+- Finding Duplicate Registrations
+- INSERT INTO statement
+- Foreign Key and Unique Index
+
+### Practical Tasks
+1. Used SELF JOIN to find student referral details.
+2. Joined registrations, students and events tables to display registration details.
+3. Inserted 5 duplicate registrations and identified duplicate student-event pairs.
+4. Used LEFT JOIN and RIGHT JOIN with UNION to perform a FULL JOIN.
+
+### SQL File
+- `fest_joins_part2.sql`
+
+### Results
+- SELF JOIN: 25 rows
+- Multiple JOIN: 200 rows
+- Duplicate Registrations: 5 rows
+- FULL JOIN using UNION: 215 rows
