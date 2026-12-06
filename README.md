@@ -70,8 +70,6 @@ Database Name: `fest_db`
 3. Open `fest_joins_part1.sql`.
 4. Execute the SQL queries to see the results.
 
-   ## Session 10 – SQL Joins Part 2
-
 ### Topics Covered
 - SELF JOIN
 - Multiple JOINs
